@@ -9,6 +9,12 @@ Raspberry Pi kernel series they were built for and predate versioning.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-02
+
+### Added
+
+- Prebuilt modules for the kernels 6.18.60 and 6.18.65
+
 ## [0.2.0] - 2026-10-06
 
 ### Changed
@@ -101,7 +107,8 @@ Raspberry Pi kernel series they were built for and predate versioning.
 - `wittypid` shuts down immediately after a shutdown alarm, and handles a missing Witty Pi gracefully
 - `powerbench.py` and debug scripts
 
-[Unreleased]: https://github.com/trackIT-Systems/wittypi4/compare/0.2.0...HEAD
+[Unreleased]: https://github.com/trackIT-Systems/wittypi4/compare/0.2.1...HEAD
+[0.2.1]: https://github.com/trackIT-Systems/wittypi4/compare/0.2.0...0.2.1
 [0.2.0]: https://github.com/trackIT-Systems/wittypi4/compare/0.1.0...0.2.0
 [0.1.0]: https://github.com/trackIT-Systems/wittypi4/compare/rpi-6.12.y...0.1.0
 [rpi-6.12.y]: https://github.com/trackIT-Systems/wittypi4/compare/rpi-6.6.y...rpi-6.12.y
